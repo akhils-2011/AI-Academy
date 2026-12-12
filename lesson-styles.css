@@ -95,3 +95,117 @@ p {
     background-color: #f2f2f2;
     color: black;
 }
+
+
+/* Quiz Styles */
+
+.quiz-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: #00357a;
+    border-radius: 0.7rem;
+    padding: 1rem;
+    margin: 0 auto;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    width: 80%;
+}
+
+.quiz-container h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    text-align: center;
+    color: white;
+}
+
+#question {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    text-align: center;
+    color: white;
+}
+
+.quiz-container button {
+    background-color: #00357a;
+    color: white;
+    border: none;
+    border-radius: 0.7rem;
+    padding: 0.5rem 1rem;
+    margin: 0.5rem;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.quiz-container button:hover {
+    background-color: #00255a;
+}
+
+.quiz-container button.correct {
+    background-color: #28a745;
+}
+
+.quiz-container button.incorrect {
+    background-color: #dc3545;
+}
+
+.answer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    padding: 1rem;
+    margin: 0 auto;
+
+    background-color: white;
+    border-radius: 0.7rem;
+    border: 1px solid #ddd;
+
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.answer:hover {
+    background-color: #f0f0f0;
+}
+
+#feedback {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-top: 1rem;
+    text-align: center;
+    color: white;
+}
+
+#next-button {
+    background-color: #00357a;
+    color: white;
+    border: none;
+    border-radius: 0.7rem;
+    padding: 0.5rem 1rem;
+    margin: 0.5rem;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+#next-button:hover:not(:disabled) {
+    background-color: #00255a;
+}
+
+#next-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#score {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-top: 1rem;
+    text-align: center;
+    color: white;
+}
