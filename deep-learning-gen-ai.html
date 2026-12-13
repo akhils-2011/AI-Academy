@@ -4,10 +4,10 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Learn | Fundamentals | Deep Learning & Generative AI</title>
-        <link rel="stylesheet" href="lesson-style.css">
+        <link rel="stylesheet" href="lesson-styles.css">
     </head>
     <body>
-        <h1>Deep Learning & Generative AI</h1>
+        <h1 class = "info-header">Deep Learning & Generative AI</h1>
         <p class = "bg-info">In this lesson, you will learn about how AI deals with complex information. Explore generative AI, neural networks, and LLMs.</p>
         <p class = "info">Deep Learning is a subset of machine learning that mirrors that network of a human brain. It allows computers to see patterns and 
         make decisions from unstructured data by itself. It works by first receiving input data like images and text. That data then goes through multiple 
@@ -25,8 +25,24 @@
         process in which the specific weights and biases present in the model get fine tuned in order to make the model more accurate. Then comes testing, which is 
         when you test the model to see how accurate it can be. One of the biggest examples of Gen AI in our world right now is ChatGPT. This is a very complex model 
         that can generate text and other kinds of media.</p>
+
+         <div class = "quiz-container">
+            <h2>Test Your Understanding</h2>
+            <p>Answer the following questions to test your understanding of the introduction to AI.</p>
+            <p id="question"></p>
+            <div id="answers"></div>
+            <p id="feedback"></p>
+            <button id="next-button">Next</button>
+            <p id="score"></p>
+        </div>
+
         <footer class="footer">
             <p>2026 AI Academy. All rights reserved.</p>
         </footer>
+
+        <script src="script.js"></script>  
+        <script>
+            createQuiz(quizzes.deepLearning);
+        </script>
     </body>
 </html>

@@ -4,16 +4,39 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Learn | Fundamentals | Training AI Models</title>
-        <link rel="stylesheet" href="lesson-style.css">
+        <link rel="stylesheet" href="lesson-styles.css">
     </head>
     <body>
-        <h1>Training AI Models</h1>
+        <h1 class = "info-header">Training AI Models</h1>
         <p class = "bg-info">In this lesson, you will learn about how AI models are trained using data and algorithms. Explore how they identify patterns using data.</p>
-        <p class = "info">When AI Models are trained, they use something called training data. Training data is the data a model receives in order for it to learn. It is then 
-        tested using something called testing data. This is data used to check whether or not the trained model can make accurate decisions. Models then use different types of 
-        machine learning in order for them to learn and adapt based on their performance. </p>
+        <p class = "info">The process of training AI models is when you optimize the model from its datasets. It learns on patterns and predictions and then uses something
+            called predictive modeling, which is when it uses that info to make accurate predictions on new data. When AI Models are trained, they use something called 
+            training data. Training data is the data a model receives in order for it to learn. It is then tested using something called testing data. This is data used
+            to check whether or not the trained model can make accurate decisions. Models then use different types of machine learning in order for them to learn and 
+            adapt based on their performance.</p>
+
+        <p class = "info">There are many different ways a model can learn and train itself. An example of this would be logistic regression. This is very similar to 
+            linear regression and is a type of linear model that analyzes the relationship between the input variables and the output variables. The main difference
+            is the output. The output in a linear model is continuous and grows. However, for logistic regression, the output is categorical. For example, whether
+            a loan is approved or not. The output is oftentimes represented by 0 and 1 to show whether it is “approved” or “not approved”.</p>
+
+         <div class = "quiz-container">
+            <h2>Test Your Understanding</h2>
+            <p>Answer the following questions to test your understanding of the introduction to AI.</p>
+            <p id="question"></p>
+            <div id="answers"></div>
+            <p id="feedback"></p>
+            <button id="next-button">Next</button>
+            <p id="score"></p>
+        </div>
+
+
         <footer class="footer">
             <p>2026 AI Academy. All rights reserved.</p>
         </footer>
+        <script src="script.js"></script>
+        <script>
+            createQuiz(quizzes.trainingAIModels);
+        </script>
     </body>
 </html>

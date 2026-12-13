@@ -7,7 +7,7 @@
         <link rel="stylesheet" href="lesson-styles.css">
     </head>
     <body>
-        <h1>Machine Learning Fundamentals</h1>
+        <h1 class = "info-header">Machine Learning Fundamentals</h1>
         <p class="bg-info">Welcome to the Machine Learning fundamentals lesson. Here you will learn the core concepts and principles of machine learning.</p>
         <p class="info">Machine Learning, in simple terms, is the process by which computers are able to recognize patterns. They then learn from these patterns
         and improve their performance. Machine Learning is also considered to be a sub-branch of AI. Instead of regular coding, which follows a strict set 
@@ -22,8 +22,24 @@
         <p class="info">Reinforcement Learning is learning that is based on trial and error. Instead of learning from a set dataset, it makes decisions and 
         receives feedback. With this feedback, it then refines itself and makes itself more accurate. For example, a model playing a video game. The AI 
         tries different actions and either receives rewards and penalties based on whether it made the right decision or not. </p>
+
+         <div class = "quiz-container">
+            <h2>Test Your Understanding</h2>
+            <p>Answer the following questions to test your understanding of the introduction to AI.</p>
+            <p id="question"></p>
+            <div id="answers"></div>
+            <p id="feedback"></p>
+            <button id="next-button">Next</button>
+            <p id="score"></p>
+        </div>
+
         <footer class="footer">
             <p>2026 AI Academy. All rights reserved.</p>
         </footer>
+
+        <script src="script.js"></script>
+        <script>
+            createQuiz(quizzes.machineLearning);
+        </script>
     </body>
 </html>

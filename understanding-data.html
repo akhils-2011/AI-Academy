@@ -48,8 +48,24 @@
         <p class = "info">Every single entry in this dataset is an example of a row. It represents one student and shows the data pertaining to that student. 
         A column, like grade and hours studied, are variables in the data set. A feature would be something the AI uses to make a prediction like grade level
         and hours studied. Finally, a label would be what the AI is trying to predict. In this case, it would be whether they passed or not.</p>
+
+         <div class = "quiz-container">
+            <h2>Test Your Understanding</h2>
+            <p>Answer the following questions to test your understanding of the introduction to AI.</p>
+            <p id="question"></p>
+            <div id="answers"></div>
+            <p id="feedback"></p>
+            <button id="next-button">Next</button>
+            <p id="score"></p>
+        </div>
+
         <footer class="footer">
             <p>2026 AI Academy. All rights reserved.</p>
         </footer>
+        <script src="script.js"></script>
+
+        <script>
+            createQuiz(quizzes.understandingData);
+        </script>
     </body>
 </html>
