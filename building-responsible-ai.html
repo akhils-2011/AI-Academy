@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Building Responsible AI</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+
+        <h1 class = "info-header">Building Responsible AI Quiz</h1>
+        <p class = "bg-info">Welcome to the Building Responsible AI quiz! This quiz will test your understanding of responsible AI practices.</p>
+        <p class = "info">Building responsible AI requires companies to ensure that artificial intelligence systems are designed, developed, and 
+        used in ways that promote fairness, transparency and accountability. Because AI systems learn from the data they are trained on, they can 
+        unintentionally reproduce existing patterns lf discrimination. For example, if a hiring algorithm is trained using historical employment data 
+        that favors certain groups, it may carry those same preferences into future hiring decisions. To reduce this risk, companies should regularly 
+        evaluate their training data, test their algorithms for potential bias, and make adjustments when unfair patterns are identified. It is also 
+        important to use diverse and representative datasets so that applicants are evaluated based on relevant qualifications, skills, and experience 
+        rather than characteristics unrelated to their ability to perform a job. </p>
+        <p class = "info">In addition to reducing bias, responsible AI requires human oversight and accountability. Although automated hiring systems 
+        can make recruitment more efficient, employers should not rely entirely on algorithms when making decisions that affect applications’ employment 
+        opportunities. Human recruiters should be able to review AI-generated results, identify potentially unfair outcomes, and reconsider decisions 
+        when necessary. Companies should also be transparent about their use of AI and take responsibility for the outcomes their systems produce. 
+        Ultimately, developing responsible AI involves more than improving the accuracy or efficacy of technology. It requires ensuring that these 
+        systems are used ethically and do not create unfair disadvantages for certain groups of people. By prioritizing fairness, regular evaluations, 
+        and human involvement, companies can develop hiring systems that are both effective and more equitable.</p>
+        <div class = "quiz-container">
+            <h2>Test Your Understanding</h2>
+            <p>Answer the following questions to test your understanding of AI tools.</p>
+            <p id="question"></p>
+            <div id="answers"></div>
+            <p id="feedback"></p>
+            <button id="next-button">Next</button>
+            <p id="score"></p>
+        </div>
+
+        <footer class="footer">
+            <p>2026 AI Academy. All rights reserved.</p>
+        </footer>
+
+        <script src="script.js"></script>  
+        <script>
+            createQuiz(quizzes.buildingResponsibleAI);
+        </script>
+    </body>
+</html>

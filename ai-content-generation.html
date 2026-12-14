@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>AI Content Generation</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <h1 class = "info-header">AI Content Generation</h1>
+        <p class = "bg-info">In this lesson, we will explore the principles and techniques of AI content generation, and how to effectively use AI models to create content.</p>
+        <p class = "info">AI content generation covers the creation of images, video, audio and all the other sorts of
+media from a written description. Microsoft Learn states that when the output you're after is
+audio or images you're going to need additional models beyond the language model to provide
+the data and patterns for that particular format and that you can quite often describe the people
+or things you'd like to appear in an image or indeed generate a very natural sounding voice from
+a piece of text.</p>
+        <p class = "info">A lot of the most well known image generators use a technique known as diffusion. IBM's
+explanation of diffusion models is that they're trained to progressively add random noise to
+images and then reverse that process so that a model can generate new images by denoising
+samples of pure noise. IBM lists Stability AI's Stable Diffusion, OpenAI's DALL-E and
+Midjourney as some of the most well known text to image models that work in this way. The
+video, music and voice tools (Runway, Sora, Suno, ElevenLabs etc) all use different model
+architectures and the names and features of these are in a constant state of flux so they should
+be checked before the site launches.</p>
+
+        <div class = "quiz-container">
+            <h2>Test Your Understanding</h2>
+            <p>Answer the following questions to test your understanding of AI content generation.</p>
+            <p id="question"></p>
+            <div id="answers"></div>
+            <p id="feedback"></p>
+            <button id="next-button">Next</button>
+            <p id="score"></p>
+        </div>
+
+        <footer class="footer">
+            <p>2026 AI Academy. All rights reserved.</p>
+        </footer>
+
+        <script src="script.js"></script>  
+        <script>
+            createQuiz(quizzes.aiContentGeneration);
+        </script>
+    </body>
+</html>

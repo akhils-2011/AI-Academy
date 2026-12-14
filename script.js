@@ -2,7 +2,7 @@
 
 const quizzes = {
 
-
+    //Fundamentals of AI Quizzes
     introductionToAI: [
         {
             question: "How are AI models built?",
@@ -308,7 +308,348 @@ const quizzes = {
             explanation: "Generative AI is a type of AI that generates new content based on learned patterns."
         }
 
+    ],
+
+    // Ethics Quizzes
+    introductionToAIEthics: [
+        {
+            question: "What is AI ethics?",
+            answers: [
+                "a. A type of AI that generates new content based on learned patterns",
+                "b. A model of AI that only analyzes existing data",
+                "c. A field where moral principles and values are applied to the development and use of AI",
+                "d. A type of programming language"
+            ],
+            correct: 2,
+            explanation: "AI ethics is a field where moral principles and values are applied to the development and use of AI."
+        },
+        {
+            question: "Why is AI ethics important?",
+            answers: [
+                "a. It helps ensure that AI systems are fair and to mitigate biases.",
+                "b. It only applies to AI systems that generate new content",
+                "c. It is not relevant to the development of AI",
+                "d. It is a type of programming language"
+            ],
+            correct: 0,
+            explanation: "AI ethics is important because it helps ensure that AI systems are fair and to mitigate biases."
+        },
+
+        {
+            question: "Why do comapanies want to use AI? What is a negative consequence?",
+            answers: [
+                "a. To replace all human workers",
+                "b. To increase efficiency and reduce costs",
+                "c. To create biased AI systems",
+                "d. To make AI systems more complex"
+            ],
+            correct: 1,
+            explanation: "Companies use AI to increase efficiency and reduce costs, but a negative consequence can be the creation of biased AI systems."
+        },
+        {
+            question:"How does AI make itself biased?",
+            answers: [
+                "a. By using only numerical data",
+                "b. By being programmed to be biased",
+                "c. By randomly making decisions",
+                "d. By learning from biased data"
+            ],
+            correct: 3,
+            explanation: "AI can become biased by learning from biased data."
+        },
+
+        {
+            question: "What can be done to mitigate AI bias?",
+            answers: [
+                "a. By using diverse and representative data",
+                "b. By ignoring the issue",
+                "c. By making AI systems more complex",
+                "d. By using only numerical data"
+            ],
+            correct: 0,
+            explanation: "Using diverse and representative data helps mitigate AI bias."
+        },
+
+
+    ],
+
+    algorithmicBiasAndFairness: [
+        {
+            question: "What is algorithmic bias?",
+            answers: [
+                "a. When AI systems make decisions based on biased data",
+                "b. When AI systems are programmed to be biased",
+                "c. When AI systems make random decisions",
+                "d. When AI systems are too complex"
+            ],
+            correct: 0,
+            explanation: "Algorithmic bias occurs when AI systems make decisions based on biased data."
+        },
+
+        {
+            question: "How does algorithmic bias affect AI systems?",
+            answers: [
+                "a. It can lead to unfair decisions",
+                "b. It can improve AI accuracy",
+                "c. It has no impact on AI systems",
+                "d. It can lead to unfair decisions"
+            ],
+            correct: 3,
+            explanation: "Algorithmic bias can lead to unfair decisions by AI systems."
+
+        },
+
+        {
+            question: "What is biases in data?",
+            answers: [
+                "a. When data is biased",
+                "b. When data is completely random",
+                "c. When data contains unfair or unrepresentative samples",
+                "d. When data is too small"
+            ],
+            correct: 2,
+            explanation: "Biases in data occur when the data contains unfair or unrepresentative samples."
+        },
+
+        {
+            question:"What is biases in algorithmic design?",
+            answers: [
+                "a. When the algorithm is perfect",
+                "b. When the algorithm is designed with biased assumptions",
+                "c. When the algorithm is too complex",
+                "d. When the algorithm is too simple"
+            ],
+            correct: 1,
+            explanation: "Biases in algorithmic design occur when the algorithm is designed with biased assumptions."
+        },
+
+        {
+            question: "What is biases in proxy data?",
+            answers: [
+                "a. When seemingly unbiased data points create unfair or unrepresentative outcomes",
+                "b. When proxy data is completely random",
+                "c. When proxy data is biased",
+                "d. When proxy data is too small"
+            ],
+            correct: 0,
+            explanation: "Biases in proxy data occur when the proxy data contains unfair or unrepresentative samples. Proxy data is often unintentional"
+        }
+
+    ],
+    
+    dataPrivacyAndSecurity: [
+        {
+            question: "What is one of the main privacy concerns associated with AI hiring systems?",
+            answers: [
+                "a. AI systems make hiring decisions too slowly.",
+                "b. Applicants' personal information may be collected and used without their knowledge.",
+                "c. Companies receive too many applications.",
+                "d. AI systems eliminate the need for personal information."
+            ],
+            correct: 1,
+            explanation: "One of the main privacy concerns associated with AI hiring systems is that applicants' personal information may be collected and used without their knowledge."
+        },
+
+        {
+            question: "Why is it important for companies to protect applicants' personal information?",
+            answers: [
+                "a. To make hiring decisions faster.",
+                "b. To increase the amount of information collected.",
+                "c. To prevent personal information from being exposed or misused.",
+                "d. To eliminate the use of AI in recruitment."
+            ],
+            correct: 2,
+            explanation: "It is important for companies to protect applicants' personal information to comply with legal regulations, maintain trust and reputation, and prevent unauthorized access and potential data breaches."  
+
+        },
+
+        {
+            question: "What is one concern about how AI recruitment companies collect information?",
+            answers: [
+                "a. They may collect more personal information than necessary.",
+                "b. They do not collect enough resumes.",
+                "c. They only use information from interviews.",
+                "d. They avoid using applicant information."
+                
+            ],
+            correct: 0,
+            explanation: "One concern about how AI recruitment companies collect information is that they may collect more personal information than necessary."
+        },
+
+        {
+            question: "How should companies handle applicants' personal information?",
+            answers: [
+                "a. Share it with unrelated organizations.",
+                "b. Keep it permanently.",
+                "c. Allow everyone to access it.",
+                "d. Only use it for appropriate purposes and protect it from unauthorized access."
+            ],
+            correct: 3,
+            explanation: "Companies should only collect necessary information and protect it to respect applicants' privacy and comply with regulations."
+        },
+
+        {
+            question: "What measures can companies take to reduce data privacy risks?",
+            answers: [
+                "a. Collect as much personal information as possible.",
+                "b. Limit access to information, use security measures, and remove data when it is no longer needed.",
+                "c. Share data freely with third parties.",
+                "d. Avoid explaining how applicant information is used."
+            ],
+            correct: 1,
+            explanation: "Companies can reduce data privacy risks by implementing strong data protection policies, using encryption, and complying with privacy regulations."
+        }
+        
+    ],
+
+    buildingResponsibleAI: [
+        {
+            question: "Why can AI systems unintentionally reproduce existing patterns of discrimination?",
+            answers: [
+                "a. They rely entirely on human decisions.",
+                "b. They do not use training data.",
+                "c. They learn from data that may already contain biases.",
+                "d. They automatically eliminate discrimination."
+            ],
+            correct: 2,
+            explanation: "AI systems can unintentionally reproduce existing patterns of discrimination if they are trained on biased data."
+        },
+
+        {
+            question: "What should companies do to reduce bias in AI hiring systems?",
+            answers: [
+                "a. Regularly examine training data and test algorithms for discrimination.",
+                "b. Allow AI to make every hiring decision.",
+                "c. Avoid updating their AI systems.",
+                "d. Focus only on making hiring faster."
+            ],
+            correct: 0,
+            explanation: "Companies should regularly evaluate their training data, test their algorithms for potential bias, and make adjustments when unfair patterns are identified."
+        }, 
+
+        {
+            question: "Why is it important to use diverse and representative datasets?",
+            answers: [
+                "a. To increase the number of rejected applicants.",
+                "b. To make AI systems more complicated.",
+                "c. To eliminate the need for recruiters.",
+                "d. To help ensure applicants are evaluated based on relevant qualifications and experience."
+            ],
+            correct: 3,
+            explanation: "Using diverse and representative datasets helps ensure that AI systems evaluate applicants based on relevant qualifications and experience, reducing the risk of bias."
+        },
+        
+        {
+            question: "Why should companies maintain human oversight when using AI for hiring?",
+            answers: [
+                "a. Humans make the hiring process completely automatic.",
+                "b. Recruiters can review AI-generated results and identify potentially unfair outcomes.",
+                "c. AI systems cannot process applications.",
+                "d. Human oversight prevents companies from using technology."
+            ],
+            correct: 1,
+            explanation: "Human oversight is crucial to ensure that AI systems are used ethically and that potentially unfair outcomes are identified and corrected."
+        },
+        {
+            question: "What is the main goal of developing responsible AI?",
+            answers: [
+                "a. To replace all human recruiters.",
+                "b. To make hiring decisions as quickly as possible.",
+                "c. To ensure AI is used ethically while reducing unfair disadvantages and discrimination.",
+                "d. To eliminate the need for training data."
+                
+
+            ],
+            correct: 2,
+            explanation: "Combining AI with human oversight helps ensure that AI systems are used ethically and that potentially unfair outcomes are identified and corrected."
+
+        }
+
+    ],
+
+    // Tools Quizzes
+
+    introductionToAITools: [
+        {
+            question: "How does generative AI differ from earlier machine learning models that mostly handled classification and prediction?",
+            answers: [
+
+                "a. It can only sort data into categories.",
+                "b. It creates new content such as text, images, audio, and code.",
+                "c. It does not need any training data.",
+                "d. It only works with images."
+
+            ],
+            correct: 1,
+            explanation: "Generative AI can create new content, such as text, images, or music, unlike earlier machine learning models that mostly handled classification and prediction."
+        },
+
+        {
+            question: "According to Microsoft Learn, what is one common way people use generative AI?",
+            answers: [
+                "a. Through chat applications.",
+                "b. Only through spreadsheet formulas.",
+                "c. Only through printed manuals.",
+                "d. Only through specialized hardware."
+            ],
+            correct: 0,
+            explanation: "Generative AI is commonly used in chat applications."
+        },
+
+        {
+            question: "According to IEEE Spectrum, what is true of many generative AI models trained on enough data?",
+            answers: [
+                "A. They can only do one narrow task.",
+                "B. They cannot produce images.",
+                "C. They are competent at a wide variety of tasks.",
+                "D. They must be retrained for every new question."
+            ],
+            correct: 2,
+            explanation: "Many generative AI models, when trained on sufficient data, demonstrating their versatility and capability to handle a wide range of tasks."
+        },
+
+        {
+            question: "Midjourney, DALL-E, Adobe Firefly, Runway, and Sora are examples of which type of AI tool?",
+            answers: [
+                "a. Chat assistants.",
+                "b. Coding assistants.",
+                "c. Research tools.",
+                "d. Image and video generators."
+            ],
+            correct: 3,
+            explanation: "Midjourney, DALL-E, Adobe Firefly, Runway, and Sora are examples of image and video generators."
+
+        },
+
+        {
+            question: "Why should the product examples in this lesson be double-checked before publishing?",
+            answers: [
+
+                "a. They are all known to be outdated.",
+                "b. They come from general knowledge rather than a single cited source, and the exact products change often.",
+                "c. They are all protected by copyright.",
+                "d. They only work in one country."
+
+            ],
+            correct: 1,
+            explanation: "Double-checking product examples before publishing helps ensure accuracy and correctness."
+        }
+
+    ],
+
+    promptEngineering: [
+
+    ],
+
+    aiContentGeneration: [
+
+    ],
+
+    aiForCoding: [
+        
     ]
+
+
 };
 
 

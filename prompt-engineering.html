@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Prompt Engineering</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <h1 class = "info-header">Prompt Engineering</h1>
+        <p class = "bg-info">In this lesson, we will explore the principles and techniques of prompt engineering, and how to effectively craft prompts for AI models.</p>
+        <p class = "info">A prompt is the instruction you give to an AI model and prompt engineering is the art of crafting
+those instructions. An AWS blog post defines it as the process of carefully designing the
+prompts/instructions you give to generative AI models in order to get the output you want. It
+describes the prompt as a guide that provides context and sets the expectations. IBM Research
+puts it down as being very important as many of the generative models are sensitive to the way
+the prompt is structured and this has led to the emergence of a whole new discipline known as
+prompt engineering.</p>
+        <p class = "info">Several techniques can be used to get even better results. GitLab's guide suggests step by step
+instructions (with relevant examples), asking the model to think step by step (i.e. chain of
+thought), and asking for reasoning prior to the final answer. Anthropic's prompt engineering
+overview has clear and direct instruction, use of XML tags to structure the prompt and chaining
+prompts (breaking down a complex task into a series of smaller tasks). A Business Insider
+article summarising Anthropic's guidance goes further and says that providing examples (what
+they call multi-shot prompting) reduces the chance of misinterpretation and enforces a
+consistent structure and style, and that assigning the model a role (e.g. news editor, financial
+planner) is one of the most effective techniques. Anthropic's own best practices post refers to
+prompt engineering as the art of structuring your instructions to get better outputs from your AI
+models.</p>
+
+        <div class = "quiz-container">
+            <h2>Test Your Understanding</h2>
+            <p>Answer the following questions to test your understanding of prompt engineering.</p>
+            <p id="question"></p>
+            <div id="answers"></div>
+            <p id="feedback"></p>
+            <button id="next-button">Next</button>
+            <p id="score"></p>
+        </div>
+
+        <footer class="footer">
+            <p>2026 AI Academy. All rights reserved.</p>
+        </footer>
+
+        <script src="script.js"></script>  
+        <script>
+            createQuiz(quizzes.promptEngineering);
+        </script>
+    </body>
+</html>
