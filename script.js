@@ -638,15 +638,193 @@ const quizzes = {
     ],
 
     promptEngineering: [
+        {
+            question: "How does an Amazon Web Services blog post define prompt engineering?",
+            answers: [
+                "a. Building the hardware that runs AI models.",
+                "b. Training a new AI model from scratch.",
+                "c. Carefully designing the prompts or instructions given to generative AI models to produce the desired outputs.",
+                "d. Translating AI answers into other languages."
+
+            ],
+            correct: 2,
+            explanation: "Prompt engineering is the process of designing and optimizing prompts to get better results from AI models."
+        },
+
+        {
+            question: "According to IBM Research, why did prompt engineering become a new discipline?",
+            answers: [
+                "a. Many generative models are sensitive to how their instructions are formatted.",
+                "b. Models only respond in one language.",
+                "c. Models never respond to prompts.",
+                "d. Models only need a single word to work well."
+            ],
+            correct: 0,
+            explanation: "Prompt engineering became a new discipline because many generative models are sensitive to how their instructions are formatted."
+        },
+
+        {
+            question: "What is the recommended approach for prompt engineering according to GitLab's guide?",
+            answers: [
+                "a. Keeping every prompt as short as possible.",
+                "b. Avoiding examples.",
+                "c. Leaving out any reasoning.",
+                "d. Adding instructions in sequential steps, including relevant examples, and asking the model to think in steps."
+            ],
+            correct: 3,
+            explanation: "GitLab's prompt engineering guide recommends adding instructions in sequential steps, including relevant examples, and asking the model to think in steps."
+
+
+        },
+
+        {
+            question: "According to the Business Insider article summarizing Anthropic's guidance, what does giving examples, sometimes called multi-shot prompting, do?",
+            answers: [
+                "a. It makes responses longer.",
+                "b. It reduces misinterpretation and enforces a consistent structure and style.",
+                "c. It guarantees the answer is factually correct.",
+                "d. It removes the need for clear instructions."
+            ],
+            correct: 1,
+            explanation: "Giving examples helps the model understand the task better and produce more accurate outputs."
+        },
+        {
+            question: "Which techniques does Anthropic's prompt engineering overview list?",
+            answers: [
+                "a. Using only one-word prompts.",
+
+                "b. Avoiding any structure in prompts.",
+
+                "c. Being clear and direct, using XML tags to structure prompts, and chaining prompts to divide complex tasks into smaller steps.",
+
+                "d. Asking the model to repeat the prompt back."
+            ],
+            correct: 2,
+            explanation: "Anthropic's prompt engineering overview lists being clear and direct, using XML tags to structure prompts, and chaining prompts to divide complex tasks into smaller steps as key techniques."
+        }
 
     ],
 
     aiContentGeneration: [
+        {
+            question: "According to Microsoft Learn, what is used when the desired output is audio or images?",
+            answers: [
+                "a. Only the language model.",
+                "b. Additional models beyond the language model that provide the data and patterns for that format.",
+                "c. A human editor.",
+                "d. A printed template."
+            ],
+            correct: 1,
+            explanation: "Microsoft Learn states that when the desired output is audio or images, both text-to-image and text-to-audio models are used."
+        },
+        {
+            question: "According to Microsoft Learn, what can users often do with these tools?",
+            answers: [
+                "a. Only edit text.",
+                "b. Only upload existing images.",
+                "c. Only choose from fixed templates.",
+                "d. Describe the people or things they want in an image and synthesize natural-sounding voices from input text."
+            ],
+            correct: 3,
+            explanation: "Microsoft Learn states that users can often generate text, images, and audio with these tools."
+        },
+        {
+            question: "According to IBM's explainer, how are diffusion models trained?",
+            answers: [
+                "a. They progressively add random noise to images and then learn to reverse that process.",
+                "b. They memorize every image on the internet.",
+                "c. They are trained only on text.",
+                "d. They are trained by copying photographs pixel by pixel."
+            ],
+            correct: 0,
+            explanation: "IBM's explainer states that diffusion models are trained by adding noise to images and learning to reverse the process."
+        },
+        {
+            question: "How can a trained diffusion model generate a new image?",
+            answers: [
+                "a. By searching the internet for a matching picture.",
+                "b. By pasting together pieces of existing photographs.",
+                "c. By denoising samples of pure noise.",
+                "d. By drawing from a fixed template."
+            ],
+            correct: 2,
+            explanation: "IBM's explainer states that diffusion models generate images by starting with random noise and iteratively refining it."
+        },
+        {
+            question: "Which of these does IBM name among the best-known text-to-image models built with diffusion?",
+            answers: [
+                "a. Suno and ElevenLabs.",
+                "b. Stable Diffusion, DALL-E, and Midjourney.",
+                "c. Grammarly and Notion AI.",
+                "d. GitHub Copilot and Cursor."
+
+            ],
+            correct: 1,
+            explanation: "IBM's explainer mentions DALL-E, Midjourney, and Stable Diffusion as well-known text-to-image models built with diffusion."
+        }
 
     ],
 
     aiForCoding: [
-        
+
+        {
+            question: "Which features does GitHub's documentation describe?",
+            answers: [
+                "a. Only a spell checker.",
+                "b. Only a tool for editing photos.",
+                "c. Only a tool for scheduling meetings.",
+                "d. Autocomplete-style inline suggestions, a chat feature, AI-generated code review suggestions, and an agent mode in editors."
+            ],
+            correct: 3,
+            explanation: "GitHub's documentation describes the features of GitHub."
+        },
+        {
+            question: "According to the GitHub Copilot documentation, what can chat in the editor do?",
+            answers: [
+                "a. Give code suggestions, explain code, generate unit tests, and suggest code fixes.",
+                "b. Only translate human languages.",
+                "c. Only design computer hardware.",
+                "d. Only store files."
+            ],
+            correct: 0,
+            explanation: "The GitHub Copilot documentation states that chat in the editor can provide code suggestions."
+        },
+        {
+            question: "Why should details about assistants like Claude Code and Cursor be verified before publishing?",
+            answers: [
+                "a. They no longer exist.",
+                "b. They are not coding tools.",
+                "c. Product details change often.",
+                "d. They only work offline."
+            ],
+            correct: 2,
+            explanation: "Details about assistants like Claude Code and Cursor should be verified before publishing to ensure accuracy, compliance, and user trust."
+        },
+        {
+            question: "According to GitHub's best practices page, what are inline suggestions best for?",
+            answers: [
+                "a. Answering questions about code in natural language.",
+                "b. Completing code snippets, variable names, and functions, generating repetitive code, generating code from natural-language comments, and generating tests.",
+                "c. Replacing the need for any testing.",
+                "d. Writing only documentation."
+            ],
+            correct: 1,
+            explanation: "Inline suggestions are best for code snippets, variable names, functions, repetitive code, code from natural-language comments, and tests."
+            
+        },
+        {
+            question: "According to the GitHub blog post, why do variable and function names matter?",
+            answers: [
+                "a. They make the file smaller.",
+                "b. The AI ignores names completely.",
+                "c. GitHub requires them.",
+                "d. Vague names like foo or bar make it hard for the tool to infer intent."
+            ],
+            correct: 3,
+            explanation: "Variable and function names matter because they affect code readability and maintainability."
+        }
+
+
     ]
 
 
@@ -804,4 +982,3 @@ if (quizzes[quizName]){
 else {
     console.error(`Quiz "${quizName}" not found.`);
 }
-
