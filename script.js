@@ -1,3 +1,69 @@
+// XP and Leveling Up System
+
+let totalXP = Number(localStorage.getItem("totalXP")) || 0;
+
+function getLevel(){
+    return Math.floor(totalXP / 300) + 1;
+}
+
+function updateXP(){
+    const xpDisplay = document.getElementById("xp-display");
+    const levelDisplay = document.getElementById("level-display");
+    const xpProgress = document.getElementById("xp-progress");
+    const xpProgressText = document.getElementById("xp-progress-text");
+    const xpRemaining = document.getElementById("xp-remaining");
+    const currentLevel = document.getElementById("current-level");
+    const nextLevel = document.getElementById("next-level");
+
+
+    const level = getLevel();
+    const progress = totalXP % 300;
+    const remaining = 300 - progress;
+
+    if (xpDisplay) xpDisplay.textContent = totalXP;
+
+    if (levelDisplay) levelDisplay.textContent = level;
+
+    if (xpProgress) {
+        xpProgress.style.width = (progress / 300 * 100) + "%";
+    }
+
+    if (xpProgressText) {
+        xpProgressText.textContent = `${progress} / 300 XP`;
+    }
+
+    if (xpRemaining) {
+        xpRemaining.textContent = `${remaining} XP until Level ${level + 1}`;
+    }
+
+    if (currentLevel) {
+        currentLevel.textContent = `Level ${level}`;
+    }
+
+    if (nextLevel) {
+        nextLevel.textContent = `Level ${level + 1}`;
+    }
+
+    
+}
+
+function awardXP(correctAnswers, totalQuestions){
+        if (totalQuestions <= 0) return;
+        const oldLevel = getLevel();
+        const xpEarned = Math.round(correctAnswers/totalQuestions * 10);
+        totalXP += xpEarned;
+        localStorage.setItem("totalXP", totalXP);
+        updateXP();
+        alert(`You earned ${xpEarned} XP!`);
+        if (getLevel() > oldLevel) {
+            alert(`Congratulations! You have reached level ${getLevel()}!`);
+        }
+}
+
+document.addEventListener("DOMContentLoaded", updateXP);
+
+
+
 //Quiz Question Here
 
 const quizzes = {
@@ -961,6 +1027,9 @@ function createQuiz(questions) {
         scoreElement.textContent = "";
 
         nextButton.style.display = "none";
+
+        //Award XP
+        awardXP(score, questions.length);
 
     }
 

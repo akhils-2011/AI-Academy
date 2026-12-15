@@ -31,13 +31,40 @@
                 </div>
 
                 <div class="XP">
-                    <h2>Here is your current XP/Level</h2>
-                    <p>Current XP: 0 | Level: 1</p>
+                    <div class="xp-main">
+
+                        <div class="level-circle">
+                            <p>LEVEL</p>
+                            <h1 id="level-display">1</h1>
+                        </div>
+
+                        <div class="xp-total">
+                            <p>TOTAL EXPERIENCE</p>
+                            <h1><span id="xp-display">0</span> XP</h1>
+                            <p id="xp-remaining">300 XP until Level 2</p>
+                        </div>
+
+                    </div>
+
+                    <div class="xp-progress-section">
+
+                        <div class="xp-progress-heading">
+                            <span>Level Progress</span>
+                            <span id="xp-progress-text">0 / 300 XP</span>
+                        </div>
+
+                        <div class="xp-bar">
+                            <div id="xp-progress"></div>
+                        </div>
+
+
+                    </div>
                 </div>
             </section>
         </main>
         <footer class="footer">
             <p>2026 AI Academy. All rights reserved.</p>
         </footer>
+        <script src="script.js"></script>
     </body>
 </html>
