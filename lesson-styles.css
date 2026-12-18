@@ -40,10 +40,18 @@ p {
     font-weight: bold;
 }
 
+.info-subheader{
+    text-align: center;
+    margin-top: 2.5rem;
+    margin-bottom: 2rem;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
 .bg-info{
     font-size: 1.7rem;
     line-height: 1.6;
-    margin-bottom: 1rem;
+    margin-bottom: 2.5rem;
     text-align: center;
 }
 
@@ -303,5 +311,107 @@ p {
 
     #next-button {
         width: 100%;
+    }
+}
+
+
+
+/*Training AI Interactive Styles*/
+.ai-process {
+    width: 90%;
+    margin: 4rem auto;
+    text-align: center;
+
+}
+
+.ai-process h2 {
+    font-size: 2rem;
+    margin-bottom: 2.5rem;
+    color: white;
+    text-align: center;
+}
+
+.process-description {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 3.5rem;
+    color: #b8c8df;
+}
+
+.process-flow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.process-card{
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background-color: #00357a;
+    color: white;
+    border-radius: 0.7rem;
+    padding: 1.5rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.process-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 35, 85, 0.3);
+}
+
+.process-card summary {
+    cursor: pointer;
+    list-style: none;
+    padding: 1rem 0.5rem;
+}
+
+.process-number{
+    display: block;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.process-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.process-card p {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #b8c8df;
+}
+
+.expand-text {
+    display: block;
+    margin-top: 1rem;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #93c5fd;
+}
+
+.process-details {
+    padding: 1rem;
+    background-color: #001d46;
+    color: #b8c8df;
+    font-size: 1rem;
+    line-height: 1.5;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.process-arrow {
+    color: #60a5fa;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+@media (max-width: 850px) {
+    .process-flow {
+        flex-direction: column;
+    }
+
+    .process-arrow {
+        transform: rotate(90deg);
     }
 }
