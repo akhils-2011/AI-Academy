@@ -1051,3 +1051,65 @@ if (quizzes[quizName]){
 else {
     console.error(`Quiz "${quizName}" not found.`);
 }
+
+//Interactive Example for Deep Learning
+
+let aiTrained = false;
+
+function trainAI() {
+    aiTrained = true;
+    document.getElementById("training-result").innerHTML =
+    "The AI has studied the examples and has been trained.";
+}
+
+function testAI() {
+    if (aiTrained == false) {
+        document.getElementById("prediction").innerHTML =
+        "Train the AI first."
+        return;
+    }
+
+    let ears = document.getElementById("ears").value;
+    let whiskers = document.getElementById("whiskers").value;
+    let snout = document.getElementById("snout").value;
+
+    let prediction = document.getElementById("prediction");
+
+
+    let catScore = 0;
+    let dogScore = 0;
+
+    // Check cat features
+    if (ears === "yes") {
+        catScore++;
+    }
+
+    if (whiskers === "yes") {
+        catScore++;
+    }
+
+    // Check dog features
+    if (snout === "yes") {
+        dogScore++;
+    }
+
+    if (whiskers === "no") {
+        dogScore++;
+    }
+
+    // Make prediction
+    if (catScore > dogScore) {
+        document.getElementById("prediction").innerHTML =
+            "🐱 The AI predicts: Cat!";
+    }
+    else if (dogScore > catScore) {
+        document.getElementById("prediction").innerHTML =
+            "🐶 The AI predicts: Dog!";
+    }
+    else {
+        document.getElementById("prediction").innerHTML =
+            "The AI is unsure!";
+    }
+}
+
+

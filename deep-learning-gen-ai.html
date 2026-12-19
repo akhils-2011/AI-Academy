@@ -29,6 +29,62 @@
         when you test the model to see how accurate it can be. One of the biggest examples of Gen AI in our world right now is ChatGPT. This is a very complex model 
         that can generate text and other kinds of media.</p>
 
+        <section class="ai-activity">
+            <h2>Train Your Own AI</h2>
+            <p>Teach the AI to recognize cats and dogs by studying examples!</p>
+
+            <h3>Step 1: Study the Training Data</h3>
+
+            <div class="examples">
+                <div class="example">
+                    <h4>🐱 Cat</h4>
+                    <p>Pointed ears: Yes</p>
+                    <p>Whiskers: Yes</p>
+                    <p>Long snout: No</p>
+                </div>
+
+                <div class="example">
+                    <h4>🐶 Dog</h4>
+                    <p>Pointed ears: Sometimes</p>
+                    <p>Whiskers: No</p>
+                    <p>Long snout: Yes</p>
+                </div>
+            </div>
+
+            <h3>Step 2: Train the AI</h3>
+            <p>Click the button to let the AI study the examples.</p>
+
+            <button onclick="trainAI()">Train AI</button>
+            <p id="training-result">AI has not been trained yet.</p>
+
+            <h3>Step 3: Test Your AI</h3>
+            <p>What animal is this?</p>
+
+            <label>Pointed ears:</label>
+            <select id="ears">
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+            </select>
+
+            <label>Whiskers:</label>
+            <select id="whiskers">
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+            </select>
+
+            <label>Long snout:</label>
+            <select id="snout">
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+            </select>
+
+            <button onclick="testAI()">Make Prediction</button>
+
+            <h3 id="prediction"></h3>
+        </section>
+
+
+
         <div class = "quiz-container">
             <h2>Test Your Understanding</h2>
             <p>Answer the following questions to test your understanding of the introduction to AI.</p>
