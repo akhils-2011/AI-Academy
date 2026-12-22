@@ -50,7 +50,7 @@ function updateXP(){
 function awardXP(correctAnswers, totalQuestions){
         if (totalQuestions <= 0) return;
         const oldLevel = getLevel();
-        const xpEarned = Math.round(correctAnswers/totalQuestions * 10);
+        const xpEarned = Math.round(correctAnswers/totalQuestions * 100);
         totalXP += xpEarned;
         localStorage.setItem("totalXP", totalXP);
         updateXP();
@@ -1110,6 +1110,72 @@ function testAI() {
         document.getElementById("prediction").innerHTML =
             "The AI is unsure!";
     }
+}
+
+
+
+// Interactive Example for Introduction to AI Tools
+
+let categories = document.querySelectorAll(".category");
+let dropZones = document.querySelectorAll(".drop-zone");
+
+let draggedItem = null;
+
+// Drag the category
+categories.forEach(category => {
+
+    category.addEventListener("dragstart", function() {
+        draggedItem = this;
+    });
+
+});
+
+// Allow dropping
+dropZones.forEach(zone => {
+
+    zone.addEventListener("dragover", function(event) {
+        event.preventDefault();
+    });
+
+    zone.addEventListener("drop", function() {
+
+        if (draggedItem != null) {
+
+            // Return previously placed category
+            if (this.firstElementChild) {
+                document.querySelector(".categories")
+                    .appendChild(this.firstElementChild);
+            }
+
+            this.innerHTML = "";
+            this.appendChild(draggedItem);
+
+            draggedItem = null;
+        }
+
+    });
+
+});
+
+// Check answers
+function checkAnswers() {
+
+    let correct = 0;
+
+    document.querySelectorAll(".question").forEach(question => {
+
+        let answer = question.dataset.answer;
+        let dropped = question.querySelector(".category");
+
+        if (dropped && dropped.id === answer) {
+            correct++;
+        }
+
+    });
+
+    document.getElementById("result").innerText =
+        "You got " + correct + " out of 4 correct!";
+
 }
 
 

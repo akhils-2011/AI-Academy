@@ -25,6 +25,29 @@ p {
 
 }
 
+/* Nav bar */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 1rem;
+    background-color: #080e1c;
+    font-size: 1.5rem;
+    width: 100%;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 1rem;
+    width: 100%;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+
 .footer{
     display: flex;
     align-items: center;
@@ -472,4 +495,80 @@ p {
 #prediction,
 #training-result {
     margin-top: 1rem;
+}
+
+/* Interactive Example for Introduction to AI Tools */
+.drag-container {
+    background: #00357a;
+    padding: 2rem;
+    border-radius: 1.5rem;
+    margin: 2.5rem auto;
+    max-width: 850px;
+}
+
+.drag-container h2,
+.drag-container p {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.3rem;
+    margin: 2.3rem 0;
+}
+
+.category {
+    background: #ffffff;
+    color: #00357a;
+    padding: 1.2rem 1.8rem;
+    border-radius: 8px;
+    cursor: grab;
+    font-weight: bold;
+}
+
+.questions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.question {
+    background: #ffffff;
+    color: #080e1c;
+    padding: 1.8rem;
+    border-radius: 0.7rem;
+}
+
+.drop-zone {
+    border: 2px dashed #4779b9;
+    padding: 1.5rem;
+    margin-top: 1.2rem;
+    text-align: center;
+    border-radius: 8px;
+    min-height: 45px;
+}
+
+.drop-zone .category {
+    display: inline-block;
+    cursor: grab;
+}
+
+.drag-container button {
+    display: block;
+    margin: 2.5rem auto 0;
+    padding: 1.2rem 2.5rem;
+    background: white;
+    color: #00357a;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#result {
+    text-align: center;
+    margin-top: 2rem;
 }

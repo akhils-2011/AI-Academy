@@ -7,13 +7,23 @@
         <link rel="stylesheet" href="lesson-styles.css">
     </head>
     <body>
+        <header>
+            <nav class="navbar">
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="learn.html">Learn</a>
+                    <a href="challenges.html">Challenges</a>
+                    <a href="achievements.html">Achievements</a>
+                </div>
+            </nav>
+        </header>
         <h1 class = "info-header">Introduction to AI Tools</h1>
         <p class = "bg-info">In this lesson, we will explore various AI tools, their applications, and how to effectively use them.</p>
         <h2 class = "info-subheader">What are AI Tools?</h2>
         <p class = "info">The vast majority of AI tools that people use these days are generative AI. IEEE Spectrum
 notes that generative AI models are already capable of producing text, images, video and audio
 and many of them are trained on such a vast amount of data that they are capable of performing
-a very wide range of tasks. The article goes on to say that prior to generative AI, most machine
+a very wide range of tasks. Prior to generative AI, most machine
 learning models would have been trained on datasets to do things like classification or
 prediction. Generative AI is a particular type of machine learning where the model is trained to
 create new content (e.g. natural language, images, audio, code) given some input from the user.
@@ -30,6 +40,50 @@ development and a range of research and productivity tools (Perplexity, Notebook
 Grammarly etc.) to help with source finding and writing. The product examples above are drawn
 from general knowledge and not from a single source so would need to be checked before
 publication.</p>
+
+            <div class = "drag-container">
+                <h2>Choose the right AI tool!</h2>
+                <p>Given the specific tasks, decide what tool would be best to use.</p>
+                <div class = "categories">
+                    <div class = "category" draggable="true" id="content">
+                        <p>Content Creation</p>
+                    </div>
+                    <div class = "category" draggable="true" id="research">
+                        <p>Research</p>
+                    </div>
+                    <div class = "category" draggable="true" id="coding">
+                        <p>Coding</p>
+                    </div>
+                    <div class = "category" draggable="true" id="chatbot">
+                        <p>Chatbot</p>
+                    </div>
+                </div>
+            </div>
+        
+
+                <div class = "questions">
+                    <div class = "question" data-answer="content">
+                        Help me create a image of a dog playing in the park.
+                        <div class="drop-zone">Drop category here</div>
+                    </div>
+                    <div class = "question" data-answer="research">
+                        Help me find some of the best budget cars in the area.
+                        <div class="drop-zone">Drop category here</div>
+                    </div>
+                    <div class = "question" data-answer="coding">
+                        Help me debug my code and fix errors.
+                        <div class="drop-zone">Drop category here</div>
+                    </div>
+                    <div class = "question" data-answer="chatbot">
+                        Create a chatbot that can answer frequently asked questions.
+                        <div class="drop-zone">Drop category here</div>
+                    </div>
+                </div>
+
+                <button onclick = "checkAnswers()">Check Answers</button>
+                <h3 id="result">Results</h3>
+
+            </div>
 
         <div class = "quiz-container">
             <h2>Test Your Understanding</h2>
