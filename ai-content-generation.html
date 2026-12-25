@@ -36,6 +36,55 @@ video, music and voice tools (Runway, Sora, Suno, ElevenLabs etc) all use differ
 architectures and the names and features of these are in a constant state of flux so they should
 be checked before the site launches.</p>
 
+        <div class = "prompt-challenge">
+            <h2>Prompt Challenge</h2>
+            <p class = "challenge-subtitle">Try to generate a better prompt</p>
+            <div class="challenge-task">
+                <span class="task-label">YOUR TASK</span>
+                <h3>Create a futuristic city</h3>
+                <p>
+                    Your goal is to write a detailed prompt that
+                    describes what your futuristic city looks like.
+                </p>
+            </div>
+
+            <div class="prompt-section">
+                <label for="student-prompt">Improve the prompt:</label>
+
+                <textarea
+                    id="student-prompt"
+                    placeholder="Describe your futuristic city..."
+                    maxlength="500"
+                ></textarea>
+
+                <div class="character-count">
+                    <span id="character-count">0</span>/500 characters
+                </div>
+
+                <button id="evaluate-button" onclick="evaluatePrompt()">
+                    Evaluate My Prompt
+                </button>
+
+                <p id="prompt-error"></p>
+            </div>
+
+            <div id="score-results" class="score-results" style="display: none;">
+
+                <h3>Your Prompt Score</h3>
+
+                <div class="score-circle">
+                    <span id="score-number">0</span>/10
+                </div>
+
+                <p id="score-feedback"></p>
+
+                <h4>Score Breakdown</h4>
+
+                <div id="score-breakdown"></div>
+
+            </div>
+        </div>
+
         <div class = "quiz-container">
             <h2>Test Your Understanding</h2>
             <p>Answer the following questions to test your understanding of AI content generation.</p>

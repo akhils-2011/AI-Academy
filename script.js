@@ -891,8 +891,159 @@ const quizzes = {
         }
 
 
-    ]
+    ],
 
+    challenge1: [
+        {
+            question: "Which image is AI?",
+            answers: [
+
+                {
+                    image: "images/ai-academy-ai-dog-img.webp",
+                    text: "Dog 1"
+                },
+                {
+                    image: "images/ai-academy-real-dog-img.jpeg",
+                    text: "Dog 2"
+                }
+
+            ],
+            correct: 0,
+            explanation: "The first image is AI."
+        },
+
+        {
+            question: "Which image is AI?",
+            answers: [
+                {
+                    image: "images/ai-academy-ai-person-running-img.webp",
+                    text: "Person 1"
+                },
+                {
+                    image: "images/ai-academy-real-person-running.jpg",
+                    text: "Person 2"
+                },
+            ],
+            correct: 0,
+            explanation: "The first image is AI."
+        },
+
+        {
+            question: "Which image is AI?",
+            answers: [
+                {
+                    image: "images/ai-academy-real-icecream-img.jpeg",
+                    text: "Ice Cream 1"
+                },
+                {
+                    image: "images/ai-academy-ai-icecream-img.webp",
+                    text: "Ice Cream 2"
+                }
+            ],
+            correct: 1,
+            explanation: "The second image is AI."
+        }
+
+
+    ],
+
+    challenge2: [
+        {
+            question: "A company trains its AI hiring system using historical employment data in which most previously hired employees were men. The system then begins favoring male applicants with similar qualifications. Which explanation BEST describes why this happens?",
+            answers: [
+                "a. The algorithm automatically gives men higher scores because of its programming language.",
+                "b. The system learns patterns from historically biased data and carries those patterns into future predictions.",
+                "c. The system is unable to compare applicants with different educational backgrounds.",
+                "d. The company has collected too much personal information from applicants."
+            ],
+            correct: 1,
+            explanation: "The system learns from trianing data. If tthat data is biased then the result will be too."
+        },
+
+        {
+            question: "An AI hiring system does not directly consider an applicant's economic background. However, it uses their ZIP code to make predictions, potentially disadvantaging applicants from certain communities. What type of bias does this BEST represent?",
+            answers: [
+                "a. Bias in algorithmic design",
+                "b. Bias in representative training data",
+                "c. Bias in proxy data",
+                "d. Bias caused by humans"
+            ],
+            correct: 2,
+            explanation: "ZIP code is a proxy for economic background."
+        },
+        {
+            question: "A hiring algorithm repeatedly selects applicants from one particular demographic group. Its future training data then reflects those same hiring decisions, causing the system to continue favoring that group. Which concept BEST explains this cycle?",
+            answers:[
+                "a. Algorithmic transparency",
+                "b. A feedback loop that reinforces existing bias",
+                "c. Data privacy protection",
+                "d. Representative data collection"
+            ],
+            correct: 1,
+            explanation: "The system reinforces its own bias."
+        }
+
+    
+
+    ],
+
+    challenge3: [
+        {
+            question: "You want an AI to write product descriptions in your brand's very specific voice, but every result sounds generic. Which change is most likely to fix this?",
+            answers: [
+                "a. Make the prompt longer by repeating the same instruction",
+                "b. Include two or three example descriptions written in your brand voice",
+                'c. Ask the AI to be "more creative"',
+                "d. Run the same prompt several times and pick the best resul"
+            ],
+            correct: 1,
+            explanation: "Examples can help AI understand the prompt better."
+        },
+        {
+            question: 'Your first prompt is "Write about climate change" Which revision is strongest?',
+            answers: [
+                'a. "You are a writer. Write something detailed about climate change."',
+                'b."Write a long essay about climate change, its history, solutions, and politics, and also quiz me on it."',
+                'c."You are a science teacher. Explain two main causes of climate change to 8th graders in under 120 words, using one analogy and ending with a one-sentence takeaway."',
+                'd."Climate change, please make it good and accurate."'
+            ],
+            correct: 2,
+            explanation: "Giving the AI a role and specific instructions helps it respond better."
+        },
+        {
+            question: "You ask one prompt to summarize an article, translate it into Spanish, write a tweet about it, and suggest five titles. The result is messy. What is the best fix?",
+            answers: [
+                'a. Add "be accurate" to the end of the prompt',
+                "b. Break the job into a series of smaller prompts where each answer feeds the next",
+                "c. Ask the AI to do all four tasks faster",
+                "d. Remove the translation request and hope for the best"
+            ],
+            correct: 1,
+            explanation: "Too many tasks at once confuse the AI. Breaking them up helps with comprehension."
+        },
+        {
+            question: "You show your prompt to a colleague who has no context, and they ask you three clarifying questions before they can follow it. What does this tell you?",
+            answers: [
+                "a. The colleague is not skilled enough",
+                "b. The prompt is probably ambiguous, so the AI will likely be confused too",
+                "c. The prompt is ready to use as is",
+                "d. The prompt needs to be shorter"
+            ],
+            correct: 1,
+            explanation: "Unclear or vague prompts confuse the AI."
+        },
+        {
+            question: "An AI keeps getting a multi-step math word problem wrong when you ask for just the answer. Which change should help most?",
+            answers: [
+                "a. Ask it to work through the problem step by step before giving its answer",
+                "b. Make the prompt shorter",
+                "c. Tell it to act as a calculator and reply with only a number",
+                "d. Ask for the answer in bold"
+            ],
+            correct: 0,
+            explanation: "Step-by-step reasoning helps the AI solve complex problems."
+        }
+    ]
 
 };
 
@@ -905,7 +1056,7 @@ function createQuiz(questions) {
     let answered = false;
 
     const questionElement = document.getElementById("question");
-    const answersElement = document.getElementById("answers");
+    const answersElement = document.getElementById("answers") || document.getElementById("img-answers");
     const feedbackElement = document.getElementById("feedback");
     const nextButton = document.getElementById("next-button");
     const scoreElement = document.getElementById("score");
@@ -930,14 +1081,31 @@ function createQuiz(questions) {
 
             const button = document.createElement("button");
 
-            button.textContent = answer;
-
             button.classList.add("answer");
 
+            // Check whether this is an image answer or a regular text answer
+            if (typeof answer === "object") {
+
+                button.classList.add("image-answer");
+
+                const img = document.createElement("img");
+                img.src = answer.image;
+                img.alt = answer.text;
+
+                const label = document.createElement("p");
+                label.textContent = answer.text;
+
+                button.appendChild(img);
+                button.appendChild(label);
+
+            } else {
+
+                button.textContent = answer;
+
+            }
+
             button.addEventListener("click", () => {
-
                 checkAnswer(index);
-
             });
 
             answersElement.appendChild(button);
@@ -1176,6 +1344,131 @@ function checkAnswers() {
     document.getElementById("result").innerText =
         "You got " + correct + " out of 4 correct!";
 
+}
+
+// Interactive Example for AI Content Generation Prompt Challenge
+
+const promptInput = document.getElementById("student-prompt");
+const errorMessage = document.getElementById("prompt-error");
+const results = document.getElementById("score-results");
+
+// Update character counter
+promptInput.addEventListener("input", function() {
+    document.getElementById("character-count").textContent =
+        promptInput.value.length;
+});
+
+// Evaluate the student's prompt
+function evaluatePrompt() {
+
+    const prompt = promptInput.value.trim().toLowerCase();
+
+    errorMessage.textContent = "";
+    results.style.display = "none";
+
+    // ERROR HANDLING
+
+    if (prompt === "") {
+        errorMessage.textContent = "Please enter a prompt first!";
+        return;
+    }
+
+    if (prompt.length < 10) {
+        errorMessage.textContent = "Your prompt is too short. Add more details!";
+        return;
+    }
+
+    if (prompt.length > 500) {
+        errorMessage.textContent = "Your prompt is too long!";
+        return;
+    }
+
+    // Scoring categories
+
+    const categories = [
+        {
+            name: "Subject",
+            words: ["city", "building", "skyscraper", "architecture"]
+        },
+        {
+            name: "Details",
+            words: ["cars", "trees", "people", "robots", "windows", "roads", "bridges", "lights"]
+        },
+        {
+            name: "Setting",
+            words: ["sky", "mountains", "ocean", "clouds", "streets", "background"]
+        },
+        {
+            name: "Lighting and Colors",
+            words: ["blue", "red", "purple", "golden", "sunset", "sunrise", "neon", "bright", "dark", "glowing"]
+        },
+        {
+            name: "Atmosphere",
+            words: ["futuristic", "peaceful", "mysterious", "magical", "busy", "modern", "beautiful", "realistic"]
+        }
+    ];
+
+    let totalScore = 0;
+    let breakdown = "";
+
+    // Calculate score for each category
+
+    categories.forEach(category => {
+
+        let matches = category.words.filter(word =>
+            new RegExp("\\b" + word + "\\b", "i").test(prompt)
+        );
+
+        let categoryScore = 0;
+
+        if (matches.length === 1) {
+            categoryScore = 1;
+        } else if (matches.length >= 2) {
+            categoryScore = 2;
+        }
+
+        totalScore += categoryScore;
+
+        breakdown += `
+            <div class="score-item">
+                ${category.name}
+                <span>${categoryScore}/2</span>
+            </div>
+        `;
+
+    });
+
+    // Display score
+
+    document.getElementById("score-number").textContent = totalScore;
+
+    document.getElementById("score-breakdown").innerHTML = breakdown;
+
+    // Feedback based on score
+
+    const feedback = document.getElementById("score-feedback");
+
+    if (totalScore >= 9) {
+        feedback.textContent =
+            "Excellent! Your prompt is very descriptive!";
+    } else if (totalScore >= 7) {
+        feedback.textContent =
+            "Great job! Your prompt includes plenty of details.";
+    } else if (totalScore >= 5) {
+        feedback.textContent =
+            "Good start! Try adding more visual details.";
+    } else {
+        feedback.textContent =
+            "Your prompt needs improvement. Try describing the environment, objects, and colors.";
+    }
+
+    results.style.display = "block";
+
+    // Scroll to results
+    results.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest"
+    });
 }
 
 
